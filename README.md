@@ -19,6 +19,7 @@ I have 2 main projects, but some future projects I'm working on are:
 * **Mythic** — An app store for Windows apps, MacOS Apps, Liunx Apps, including old 32-bit applications for iOS and Android 
 * **STC (Super Tiny Core)** — An OS kernel for my operating system
 * **MMCC (MehrsamMod Common Controls)** — A keyboard driver for STC
+* **MakeItEMU** - A emulator maker that makes making an emulator easier
 
 # When Am I Active?
 
